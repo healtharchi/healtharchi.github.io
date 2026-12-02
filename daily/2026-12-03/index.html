@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2026-12-03 のAI公式アップデート（7件） | AI一次情報デイリー</title><meta name="description" content="2026-12-03 に確認した公式発表 7 件の要約と判定。主な項目: Per-model token breakdown in the AI usage REST API"><link rel="canonical" href="https://healtharchi.github.io/daily/2026-12-03/"><link rel="alternate" type="application/rss+xml" title="AI一次情報デイリー" href="https://healtharchi.github.io/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="google-site-verification" content="_NVhFI_B55-3zLldzhOMXe-0zPVzY5gzc1mwqOu9IYM"><meta name="robots" content="noindex"><meta name="robots" content="max-image-preview:large"><meta property="og:site_name" content="AI一次情報デイリー"><meta property="og:type" content="website"><meta property="og:title" content="2026-12-03 のAI公式アップデート（7件）"><meta property="og:description" content="2026-12-03 に確認した公式発表 7 件の要約と判定。主な項目: Per-model token breakdown in the AI usage REST API"><meta property="og:url" content="https://healtharchi.github.io/daily/2026-12-03/"><meta property="og:image" content="https://healtharchi.github.io/og-default.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2026-12-03 のAI公式アップデート（7件）"><meta name="twitter:description" content="2026-12-03 に確認した公式発表 7 件の要約と判定。主な項目: Per-model token breakdown in the AI usage REST API"><meta name="twitter:image" content="https://healtharchi.github.io/og-default.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-3LNRYGPH78"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3LNRYGPH78');</script><link rel="stylesheet" href="/_astro/Base.iEgBZBU_.css"></head><body><header class="site"><div class="container"><a class="brand" href="/">AI一次情報デイリー<small>一次情報だけ。毎日。判定つき。</small></a><nav aria-label="メイン"><a href="/reference/models/">料金定点表</a><a href="/daily/">日次</a><a href="/posts/">記事</a><a href="/editorial-policy/">編集方針</a><a href="/rss.xml">RSS</a></nav></div></header><main><div class="container"><article><div class="meta"><span class="chip type">日次ダイジェスト</span><time datetime="2026-12-02T22:56:39.000Z">2026-12-03</time><span class="badge">✓ AI検品済み（各項目を出典と照合）</span></div><h1>2026-12-03 のAI公式アップデート（7件）</h1><p class="meta">2026-12-03 に確認した公式発表 7 件の要約と判定。主な項目: Per-model token breakdown in the AI usage REST API</p><p>公式発表 7 件。各項目は公式一次情報の要約で、判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しています。</p>
+<h2 id="1-per-model-token-breakdown-in-the-ai-usage-rest-api">1. Per-model token breakdown in the AI usage REST API</h2>
+<p><strong>GitHub</strong>（2026-12-02） ／ 判定: <strong>○ 試す価値あり</strong> ／ 重要度 3/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>GitHub REST API の AI クレジット利用量エンドポイントが、AI クレジットの裏にあるトークン数をモデル別に返すようになった。各利用項目に料金や割引の調整前の生のトークン数が6種類含まれ、AI usage report と同じ定義で集計される。</p>
+<ul>
+<li>提供条件: Copilot Business と Copilot Enterprise は管理者のみ、Copilot for individuals は全員が対象。トークン数は原則2026年12月1日の利用分から。</li>
+<li>料金: トークン数は料金や割引の調整を含まない生の値（without pricing or discount adjustments）。料金そのものの記述はなし。</li>
+<li>関係する人: 企業のIT部門、開発者、Copilot の管理者</li>
+<li>今日できること: Enterprise・Organization・User の ai_credit/usage エンドポイントを呼び、レスポンスに tokenInput などの6フィールドが含まれるか確認する ／ 期間・ユーザー・モデルのフィルターを使い、モデル別のトークン消費を自社のダッシュボードに取り込む ／ 2026年12月1日より前の利用分のトークン詳細は、請求設定の AI usage ページから AI usage report をダウンロードして確認する</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/">https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/</a></li>
+</ul>
+<h2 id="2-glm-54-is-now-available-on-mistral-cloud-on-day-zero">2. GLM-5.4 is now available on Mistral Cloud, on day zero.</h2>
+<p><strong>Mistral AI</strong>（2026-12-02） ／ 判定: <strong>○ 試す価値あり</strong> ／ 重要度 3/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>Mistral は、Z.ai の新しい主力コーディング・エージェント向けモデル GLM-5.4 を、公開初日から Mistral Cloud で提供開始した。GLM-5.4 は Z.ai の Loop Transformer アーキテクチャを採用した初のモデルで、画像入力と最大1Mトークンのコンテキストに対応し、EU の地域エンドポイントで GLM-5.3 と同じ料金で提供される。</p>
+<ul>
+<li>提供条件: Mistral Cloud の EU 地域エンドポイントで提供。オンデマンド、利用量のコミット、専用キャパシティから選択。日本からの利用可否の記述はない。</li>
+<li>料金: GLM-5.3 と同じ定価。入力 $1.4 /M Tokens、キャッシュ入力 $0.14 /M Tokens、出力 $4.4 /M Tokens。</li>
+<li>関係する人: 開発者、企業のIT部門</li>
+<li>今日できること: Mistral Cloud で GLM-5.3 を使っている場合、同じ API でモデルIDを zai-glm-5-4 に切り替えて挙動と出力を比べる ／ UI のスクリーンショットや構成図を入力に使うコーディング作業で、GLM-5.4 の画像入力を試す ／ データを EU 内で扱う必要がある場合、EU 地域エンドポイントと zero data retention の条件を自社の要件と照らし合わせる</li>
+<li>出典: <a href="https://mistral.ai/news/glm-5-4/">https://mistral.ai/news/glm-5-4/</a></li>
+</ul>
+<h2 id="3-billing-usage-report-api-limited-to-the-past-24-months">3. Billing usage report API limited to the past 24 months</h2>
+<p><strong>GitHub</strong>（2026-12-02） ／ 判定: <strong>△ 様子見</strong> ／ 重要度 3/5 ／ 提供: 発表のみ・日本: 不明</p>
+<p>GitHub は、2027年1月1日から Get billing usage report の REST API エンドポイントが過去24か月分のデータだけを返すようになると告知した。AI credit や premium request の利用量レポートなど、他の利用量レポートのエンドポイントと保持期間を揃える変更で、24か月より古いデータが必要なら期限前に書き出すよう案内している。</p>
+<ul>
+<li>提供条件: 2027年1月1日から適用。全プランのユーザーと組織、データレジデンシーを含む GitHub Enterprise Cloud の企業が対象。</li>
+<li>関係する人: 企業のIT部門、経理・請求の担当者、開発者</li>
+<li>今日できること: Get billing usage report の REST API で24か月より古い利用量データを使っているか確認する ／ 24か月より古いデータが必要なら、2027年1月1日より前に同じエンドポイントから書き出して保存する</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/">https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/</a></li>
+</ul>
+<h2 id="4-the-demand-for-frontier-intelligence">4. The demand for frontier intelligence</h2>
+<p><strong>OpenAI</strong>（2026-12-02） ／ 判定: <strong>△ 様子見</strong> ／ 重要度 3/5 ／ 提供: 不明・日本: 不明</p>
+<p>OpenAI Economic Research が、ChatGPT Business と ChatGPT Enterprise の利用者による大型推論モデル（フロンティアモデル）の使い方を分析した報告を公表した。4月20日から11月22日の間に、アクティブな法人利用者1人あたりの週間フロンティアモデル要求数は3.5倍に増え、技術系の職種ほど多く使い、GDPval の改善が大きい部署ほど利用の伸びが速い傾向が示された。</p>
+<ul>
+<li>提供条件: 研究報告で、製品の提供ではない。</li>
+<li>関係する人: 経営層、企業のIT部門、AI導入の担当者</li>
+<li>今日できること: 自社の ChatGPT Business または Enterprise で、部署ごとに大型推論モデルの使われ方を見比べる材料として、この報告の部署別の傾向を参照する ／ モデル選定でベンチマークの点数を見る際、相関が0.34にとどまるという結果を踏まえ、自社の業務での試用結果とあわせて判断する</li>
+<li>出典: <a href="https://openai.com/index/the-demand-for-frontier-intelligence">https://openai.com/index/the-demand-for-frontier-intelligence</a></li>
+</ul>
+<h2 id="5-content-authenticity-and-detection-tools-for-generative-ai-transparency">5. Content authenticity and detection tools for generative AI transparency</h2>
+<p><strong>Mistral AI</strong>（2026-12-02） ／ 判定: <strong>○ 試す価値あり</strong> ／ 重要度 3/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>Mistral は、生成した出力への印付けと、その検出の機能を自社の製品と推論層で提供開始した。印付けは電子透かしと C2PA 仕様に沿ったメタデータという2つの独立した技術を組み合わせたもので、Vibe では常に有効、API と Studio では既定で無効のため利用者が有効にする。検出には API と公開の確認ページ mistral.ai/verify が用意されている。</p>
+<ul>
+<li>提供条件: SaaS の顧客は設定不要で本日から利用可。Mistral Private Cloud は展開中。自社運用は設定作業が顧客の責任。Vibe は常に有効（OCR と音声書き起こしのモデルを除く）、API と Studio は既定で無効。</li>
+<li>関係する人: 開発者、企業のIT部門、コンプライアンス担当者</li>
+<li>今日できること: API を使う場合は、印付けを有効にするリクエストのパラメータを技術文書で確認し、呼び出しごとに設定する ／ Studio を使う組織では、Enterprise の設定で印付けの切り替えを確認する ／ 手元のファイルが Mistral 由来かを調べるには、mistral.ai/verify または検出 API で確認する</li>
+<li>出典: <a href="https://mistral.ai/news/content-authenticity/">https://mistral.ai/news/content-authenticity/</a></li>
+</ul>
+<h2 id="6-keyrings-and-textorca-a-diversity-preserving-distortion-free-watermark-and-a-stronger-detector-served-under-speculative-decoding">6. Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</h2>
+<p><strong>Mistral AI</strong>（2026-12-02） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 不明・日本: 不明</p>
+<p>Mistral は、LLM の生成文に印を付ける方式 Keyrings と、その検出器 TextOrca を研究記事として公表した。Keyrings は出力の確率分布を歪めずに印を付け、隠された鍵束を要求ごとに切り替えることで同じ指示に対する回答の多様性を保つ。TextOrca は校正なしで保守的な p 値を返し、ML4 の256トークン出力・偽陽性率0.1%の条件で91〜95%の検出率を示したとしている。</p>
+<ul>
+<li>提供条件: 研究記事で、Keyrings と TextOrca の提供時期や入手方法についての記述はない。</li>
+<li>関係する人: AI研究者、開発者、AI基盤の運用担当者</li>
+<li>今日できること: 生成文の出所を示す仕組みを検討する場合、検出が確率的で p 値に基づくこと、偽陽性率を目標値以下に抑える設計であることを前提に評価する ／ 投機的デコードを使う推論基盤では、印付けが受理率とスループットに与える影響を自社の条件で測る</li>
+<li>出典: <a href="https://mistral.ai/news/keyrings-textorca-watermark/">https://mistral.ai/news/keyrings-textorca-watermark/</a></li>
+</ul>
+<h2 id="7-run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx">7. Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</h2>
+<p><strong>NVIDIA</strong>（2026-12-02） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 不明・日本: 不明</p>
+<p>NVIDIA は、256個の Groq 3 LPU を収めたラック規模のシステム NVIDIA Groq 3 LPX を紹介し、その LPU を量子誤り訂正（QEC）の復号に使った実験の結果を公表した。LPU は実行の予定を事前に固定する決定的な構造で、表面符号では CPU の PyMatching より1桁以上速く、gross code では GPU の Relay-BP より2桁以上低い遅延を示したとしている。</p>
+<ul>
+<li>提供条件: 提供時期・入手方法についての記述はなく、LPU と LPX トレイについて詳しく知るよう案内されている。</li>
+<li>関係する人: 量子コンピューティングの研究者、AIインフラの担当者、開発者</li>
+<li>今日できること: 量子誤り訂正の復号に使う基盤を検討する場合、NVIDIA Groq 3 LPU と LPX トレイの情報を確認する ／ 自社の処理が LPU に向くかを、グラフ・行列の形・演算の順序がコンパイル時に決まっているかという観点で見極める</li>
+<li>出典: <a href="https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/">https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/</a></li>
+</ul>
+<p class="notice">このページは公式一次情報の要約です。判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しており、性能の評価ではありません。契約・導入の前に必ず出典をご確認ください。</p></article><nav class="pager" aria-label="前後のダイジェスト"><span><a href="/daily/2026-12-02/">← 2026-12-02</a></span><span><a href="/daily/">一覧</a></span><span></span></nav></div></main><footer class="site"><div class="container"><div><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針・検品基準</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a><a href="/rss.xml">RSS</a></div><p>© 2026 AI一次情報デイリー. 記事はAIが公式一次情報から生成し、AIが検品した上で公開しています。出典は各記事末尾に明記しています。</p></div></footer></body></html>
