@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2026-12-05 のAI公式アップデート（6件） | AI一次情報デイリー</title><meta name="description" content="2026-12-05 に確認した公式発表 6 件の要約と判定。主な項目: GitHub Copilot in VS Code, November 2026 releases"><link rel="canonical" href="https://healtharchi.github.io/daily/2026-12-05/"><link rel="alternate" type="application/rss+xml" title="AI一次情報デイリー" href="https://healtharchi.github.io/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="google-site-verification" content="_NVhFI_B55-3zLldzhOMXe-0zPVzY5gzc1mwqOu9IYM"><meta name="robots" content="noindex"><meta name="robots" content="max-image-preview:large"><meta property="og:site_name" content="AI一次情報デイリー"><meta property="og:type" content="website"><meta property="og:title" content="2026-12-05 のAI公式アップデート（6件）"><meta property="og:description" content="2026-12-05 に確認した公式発表 6 件の要約と判定。主な項目: GitHub Copilot in VS Code, November 2026 releases"><meta property="og:url" content="https://healtharchi.github.io/daily/2026-12-05/"><meta property="og:image" content="https://healtharchi.github.io/og-default.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2026-12-05 のAI公式アップデート（6件）"><meta name="twitter:description" content="2026-12-05 に確認した公式発表 6 件の要約と判定。主な項目: GitHub Copilot in VS Code, November 2026 releases"><meta name="twitter:image" content="https://healtharchi.github.io/og-default.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-3LNRYGPH78"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3LNRYGPH78');</script><link rel="stylesheet" href="/_astro/Base.iEgBZBU_.css"></head><body><header class="site"><div class="container"><a class="brand" href="/">AI一次情報デイリー<small>一次情報だけ。毎日。判定つき。</small></a><nav aria-label="メイン"><a href="/reference/models/">料金定点表</a><a href="/daily/">日次</a><a href="/posts/">記事</a><a href="/editorial-policy/">編集方針</a><a href="/rss.xml">RSS</a></nav></div></header><main><div class="container"><article><div class="meta"><span class="chip type">日次ダイジェスト</span><time datetime="2026-12-04T22:52:42.000Z">2026-12-05</time><span class="badge">✓ AI検品済み（各項目を出典と照合）</span></div><h1>2026-12-05 のAI公式アップデート（6件）</h1><p class="meta">2026-12-05 に確認した公式発表 6 件の要約と判定。主な項目: GitHub Copilot in VS Code, November 2026 releases</p><p>公式発表 6 件。各項目は公式一次情報の要約で、判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しています。</p>
+<h2 id="1-github-copilot-in-vs-code-november-2026-releases">1. GitHub Copilot in VS Code, November 2026 releases</h2>
+<p><strong>GitHub</strong>（2026-12-04） ／ 判定: <strong>△ 様子見</strong> ／ 重要度 3/5 ／ 提供: プレビュー・日本: 不明</p>
+<p>GitHub は、2026年11月に出た VS Code v1.145〜v1.148 の Copilot 関連の主な更新をまとめた。エージェントが既定の Chrome か Edge を操作する Browser Use（プレビュー）、エージェントのセッションを受信箱のように並べる Inbox mode（実験的）、チャットを別ウィンドウで開く chat windows（プレビュー）、リモート環境の管理と Dev Container の作成、サンドボックスの権限付与とチャット内でのパスワード入力が含まれる。</p>
+<ul>
+<li>提供条件: 機能ごとに段階が異なる。Browser Use・リモート HTML のプレビュー・chat windows はプレビュー、Inbox mode と Dev Container 作成は実験的で、いずれも設定を有効にして使う。対象プランと地域の記載は出典に無い。</li>
+<li>関係する人: 開発者、企業のIT部門</li>
+<li>今日できること: GitHub Copilot のブラウザー拡張を入れ、Node.js 22 以降を PATH に置いたうえで chat.agentHost.browserUse.enabled を有効にして VS Code を再起動し、ローカルの Copilot harness セッションで /plugin enable browser-use を入力する ／ Settings で sessions.list.inboxEnabled を有効にし、セッション一覧で Inbox の切り替えをオンにする ／ sessions.chatWindows.enabled を有効にし、チャットかセッションを右クリックして Open in &gt; New Window を選ぶ ／ workbench.browser.enableRemoteProxy を有効にし、Explorer でリモートの HTML ファイルを右クリックして Open in Integrated Browser を選ぶ</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/">https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/</a></li>
+</ul>
+<h2 id="2-github-copilot-server-to-server-authentication-is-now-generally-available">2. GitHub Copilot server-to-server authentication is now generally available</h2>
+<p><strong>GitHub</strong>（2026-12-03） ／ 判定: <strong>○ 試す価値あり</strong> ／ 重要度 3/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>GitHub は、GitHub Copilot の server-to-server authentication を一般提供にした。Copilot SDK で作ったサービスやエージェントが、サインインした利用者の資格情報に頼らず、短命な GitHub App installation token で組織を代表してリクエストを送れる。利用はアプリを入れた組織に帰属して請求され、組織のモデルポリシー・予算・支出の制御がそのまま適用される。</p>
+<ul>
+<li>提供条件: 一般提供。対象プランと地域の記載は出典に無い。</li>
+<li>料金: 利用は、アプリがインストールされた組織に帰属し請求される。金額の記載は無い。</li>
+<li>関係する人: 開発者、企業のIT部門、組織の管理者</li>
+<li>今日できること: 出典が挙げる「server-to-server authentication for the Copilot SDK」と「managing GitHub App access to your organization’s Copilot」の文書を読む ／ 組織のオーナーは AI usage の CSV レポートで、アプリに帰属する利用を確認する ／ 不要になったアプリは一時停止かアンインストールでアクセスを止める</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/">https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/</a></li>
+</ul>
+<h2 id="3-codeql-22756-improves-precision-and-updates-bundled-jdk">3. CodeQL 2.27.5/6 improves precision and updates bundled JDK</h2>
+<p><strong>GitHub</strong>（2026-12-04） ／ 判定: <strong>○ 試す価値あり</strong> ／ 重要度 3/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>GitHub は CodeQL 2.27.5 と 2.27.6 を公開した。2.27.5 は Rust の安全でないデシリアライズの検出と、JavaScript・TypeScript・Python での Model Context Protocol (MCP) サーバーへの入力の追跡を加えた。2.27.6 は同梱の JDK を Temurin jdk-25.0.5.1+2 に更新し、Java4Shell（CVE-2026-114938）を緩和する。</p>
+<ul>
+<li>提供条件: github.com の GitHub code scanning の利用者には自動で配られる。GitHub Enterprise Server は今後の 3.24 のリリースに含まれる予定で、それより古い版では CodeQL を手動で上げられる。地域の記載は無い。</li>
+<li>関係する人: 開発者、セキュリティ担当者、GitHub Enterprise Server の管理者</li>
+<li>今日できること: 古い版の GitHub Enterprise Server を使っている場合は、CodeQL の版を手動で上げる ／ MCP サーバーを JavaScript・TypeScript・Python で書いている場合は、ai threat model を有効にして解析する ／ 詳細は CodeQL 2.27.5 changelog と CodeQL 2.27.6 changelog で確認する</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/">https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/</a></li>
+</ul>
+<h2 id="4-monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization">4. Monitor AWS Quick and Kiro usage and adoption across your organization</h2>
+<p><strong>AWS</strong>（2026-12-04） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 不明・日本: 不明</p>
+<p>AWS は、AWS Quick と Kiro の利用状況を組織内で把握する手順を公開した。オープンソースのセットアップ用スクリプトが 4 種類の利用ログ（chat activity、agent hours、feedback、index usage）を自分の Amazon S3 バケットへ届け、Quick のデータセットと任意のスターターダッシュボードを作る。追加の 2 本のスクリプトで Kiro の利用と組織の情報を結合できる。</p>
+<ul>
+<li>提供条件: AWS Quick が使えるリージョンの AWS アカウントが前提。出典の例は us-east-1。対応リージョンの一覧と日本のリージョンについての記載は無い。</li>
+<li>料金: 費用は、更新ごとの Athena のスキャン、SPICE の容量、S3 の保存、CloudWatch Logs の配信から発生する。ある 1 週間の例では、ログは約 89 KB、SPICE 容量は約 0.3 MB、日次更新の Athena スキャンは約 77 KB。金額の記載は無い。</li>
+<li>関係する人: 企業のIT部門、AWS Quick と Kiro の管理者、経営層</li>
+<li>今日できること: 同じリージョンの AWS CloudShell に quick_usage_datasets_setup.py をアップロードし、python3 quick_usage_datasets_setup.py –dry-run で内容を確かめてから python3 quick_usage_datasets_setup.py –region us-east-1 のようにリージョンを指定して実行する ／ 10〜15 分後に各 quick-usage-* データセットで Refresh now を選び、行が読み込まれることを確認する ／ 共有していない人がダッシュボードを開けないことを確認する ／ Kiro の利用を足す場合は、基本のセットアップの後に python3 kiro_usage_datasets_setup.py を実行する</li>
+<li>出典: <a href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/">https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</a></li>
+</ul>
+<h2 id="5-v04020">5. v0.40.20</h2>
+<p><strong>Ollama</strong>（2026-11-28） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>Ollama v0.40.20 が公開され、Google の医療向けオープンモデル Medgemma 2 と、Ai2 の vision-language モデル群 Molmo 3（4B と 8B）が使えるようになった。Molmo 3 はこのリリースでは Apple silicon のみの対応。ほかに Gemma 4 の画像と tool call の変更、OpenAI 互換の completion エンドポイントの変更などが含まれる。</p>
+<ul>
+<li>提供条件: Molmo 3 はこのリリースでは Apple silicon のみ対応で、他のプラットフォームは今後の対応予定。地域の記載は無い。</li>
+<li>関係する人: 開発者、ローカルでモデルを動かす利用者、医療分野でAIを扱う開発者</li>
+<li>今日できること: Ollama v0.40.20 で ollama run medgemma2 を実行して Medgemma 2 を試す ／ Apple silicon の環境で ollama run molmo3 を実行して Molmo 3 を試す</li>
+<li>出典: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.20">https://github.com/ollama/ollama/releases/tag/v0.40.20</a></li>
+</ul>
+<h2 id="6-v04021">6. v0.40.21</h2>
+<p><strong>Ollama</strong>（2026-12-04） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>Ollama v0.40.21 が公開され、Alibaba の新しいモデル Qwen4-35B-A3B が使えるようになった。ほかに llama.cpp の版の更新、ビルド設定の追加、show api の licenses 項目の文書化が含まれる。</p>
+<ul>
+<li>提供条件: v0.40.21 は Latest のリリースとして公開されている。地域と対応環境の記載は無い。</li>
+<li>関係する人: 開発者、ローカルでモデルを動かす利用者</li>
+<li>今日できること: Ollama を v0.40.21 に更新する ／ リリースページの Full Changelog で v0.40.20 からの変更を確認する</li>
+<li>出典: <a href="https://github.com/ollama/ollama/releases/tag/v0.40.21">https://github.com/ollama/ollama/releases/tag/v0.40.21</a></li>
+</ul>
+<p class="notice">このページは公式一次情報の要約です。判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しており、性能の評価ではありません。契約・導入の前に必ず出典をご確認ください。</p></article><nav class="pager" aria-label="前後のダイジェスト"><span><a href="/daily/2026-12-04/">← 2026-12-04</a></span><span><a href="/daily/">一覧</a></span><span></span></nav></div></main><footer class="site"><div class="container"><div><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針・検品基準</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a><a href="/rss.xml">RSS</a></div><p>© 2026 AI一次情報デイリー. 記事はAIが公式一次情報から生成し、AIが検品した上で公開しています。出典は各記事末尾に明記しています。</p></div></footer></body></html>
