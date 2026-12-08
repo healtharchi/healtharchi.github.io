@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2026-12-09 のAI公式アップデート（5件） | AI一次情報デイリー</title><meta name="description" content="2026-12-09 に確認した公式発表 5 件の要約と判定。主な項目: Scaling a coordinated response to critical vulnerabilities"><link rel="canonical" href="https://healtharchi.github.io/daily/2026-12-09/"><link rel="alternate" type="application/rss+xml" title="AI一次情報デイリー" href="https://healtharchi.github.io/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="google-site-verification" content="_NVhFI_B55-3zLldzhOMXe-0zPVzY5gzc1mwqOu9IYM"><meta name="robots" content="noindex"><meta name="robots" content="max-image-preview:large"><meta property="og:site_name" content="AI一次情報デイリー"><meta property="og:type" content="website"><meta property="og:title" content="2026-12-09 のAI公式アップデート（5件）"><meta property="og:description" content="2026-12-09 に確認した公式発表 5 件の要約と判定。主な項目: Scaling a coordinated response to critical vulnerabilities"><meta property="og:url" content="https://healtharchi.github.io/daily/2026-12-09/"><meta property="og:image" content="https://healtharchi.github.io/og-default.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2026-12-09 のAI公式アップデート（5件）"><meta name="twitter:description" content="2026-12-09 に確認した公式発表 5 件の要約と判定。主な項目: Scaling a coordinated response to critical vulnerabilities"><meta name="twitter:image" content="https://healtharchi.github.io/og-default.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-3LNRYGPH78"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3LNRYGPH78');</script><link rel="stylesheet" href="/_astro/Base.iEgBZBU_.css"></head><body><header class="site"><div class="container"><a class="brand" href="/">AI一次情報デイリー<small>一次情報だけ。毎日。判定つき。</small></a><nav aria-label="メイン"><a href="/reference/models/">料金定点表</a><a href="/daily/">日次</a><a href="/posts/">記事</a><a href="/editorial-policy/">編集方針</a><a href="/rss.xml">RSS</a></nav></div></header><main><div class="container"><article><div class="meta"><span class="chip type">日次ダイジェスト</span><time datetime="2026-12-08T22:52:47.000Z">2026-12-09</time><span class="badge">✓ AI検品済み（各項目を出典と照合）</span></div><h1>2026-12-09 のAI公式アップデート（5件）</h1><p class="meta">2026-12-09 に確認した公式発表 5 件の要約と判定。主な項目: Scaling a coordinated response to critical vulnerabilities</p><p>公式発表 5 件。各項目は公式一次情報の要約で、判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しています。</p>
+<h2 id="1-scaling-a-coordinated-response-to-critical-vulnerabilities">1. Scaling a coordinated response to critical vulnerabilities</h2>
+<p><strong>OpenAI</strong>（2026-12-08） ／ 判定: <strong>△ 様子見</strong> ／ 重要度 4/5 ／ 提供: 不明・日本: 不明</p>
+<p>OpenAI は、Searchlight Cyber の研究者が Codex と Daybreak モデルを使って Windows 上の .NET で見つけた深刻な脆弱性「NemesIIS」について、影響範囲の調査と対応の調整に Codex を使った経緯を公表した。OpenAI がテストした Exchange サーバーではサインインなしでコードを実行でき、SharePoint サーバーではサイトのコンテンツを追加・編集できるアカウントが必要だった。Microsoft はセキュリティ更新を公開しており、影響は Exchange と SharePoint にとどまらないとされる。</p>
+<ul>
+<li>提供条件: 脆弱性対応の経緯の公表で、製品の提供開始の発表ではない。Daybreak へのアクセスは、信頼できるセキュリティ研究者、セキュリティ企業、オープンソースのメンテナー、重要サービスを守る組織向けに広げたと記載。</li>
+<li>関係する人: 企業のIT部門、Exchange Server・SharePoint Server の管理者、セキュリティ担当、自社でメールサーバーを動かす中小企業</li>
+<li>今日できること: Windows 環境のどこに影響を受けるバージョンの .NET Framework が入っているかを確認する。 ／ Microsoft が公開した該当のセキュリティ更新を適用する。 ／ Microsoft のガイダンスを確認する。</li>
+<li>出典: <a href="https://openai.com/index/vulnerability-response-with-ai">https://openai.com/index/vulnerability-response-with-ai</a></li>
+</ul>
+<h2 id="2-dependabot-self-hosted-runners-will-require-docker-23">2. Dependabot self-hosted runners will require Docker 23+</h2>
+<p><strong>GitHub</strong>（2026-12-08） ／ 判定: <strong>△ 様子見</strong> ／ 重要度 3/5 ／ 提供: 発表のみ・日本: 不明</p>
+<p>GitHub は、February 1, 2027 から、Docker を使うセルフホストランナー上の Dependabot の更新に Docker Engine 23.0.0 以上が必要になると告知した。古い Docker のままのセルフホストのジョブは、要件の発効後に失敗する。</p>
+<ul>
+<li>提供条件: 要件の発効は February 1, 2027。対象は Docker を使うセルフホストランナー上の Dependabot の更新と、エアギャップ環境向けに Dependabot のイメージを手動で pull するマシン。</li>
+<li>関係する人: セルフホストランナーを運用する開発者、GitHub Enterprise Server の管理者、CI 基盤の担当者</li>
+<li>今日できること: セルフホストランナーの Docker Engine のバージョンを確認し、23.0.0 未満なら February 1, 2027 までに上げる。 ／ Actions Runner Controller を dind モードで使っている場合は、docker:dind イメージのバージョンを確認する。 ／ エアギャップ環境向けに Dependabot のイメージを手動で pull しているマシンの Docker のバージョンも確認する。</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/">https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/</a></li>
+</ul>
+<h2 id="3-manage-custom-pattern-dry-runs-via-rest-api">3. Manage custom pattern dry runs via REST API</h2>
+<p><strong>GitHub</strong>（2026-12-08） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>GitHub は、secret scanning のカスタムパターンのドライラン（試し実行）を REST API から開始・監視・キャンセル要求できるようにした。1 回のリクエストで未公開のカスタムパターンを最大 100 件まで試せる。カスタムパターンの公開は引き続き UI で行う。</p>
+<ul>
+<li>提供条件: カスタムパターンは GitHub Secret Protection を有効にした GitHub Team または GitHub Enterprise の Organization 所有リポジトリが対象。Enterprise レベルのエンドポイントは admin:enterprise スコープの personal access token (classic) のみ対応。リポジトリは secret scanning が有効である必要がある。</li>
+<li>関係する人: セキュリティ担当、GitHub の Organization・Enterprise の管理者</li>
+<li>今日できること: POST …/secret-scanning/custom-patterns/dry-runs でドライランを開始し、GET …/secret-scanning/custom-patterns/dry-runs/{dry_run_id} で状態とパターンごとの一致件数を確認する。 ／ 完了通知が要る場合は secret_scanning_custom_pattern の webhook イベントを購読し、bulk_dry_run_completed アクションを処理する。</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/">https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/</a></li>
+</ul>
+<h2 id="4-millennium-expands-access-to-openai-models-and-expertise">4. Millennium expands access to OpenAI models and expertise</h2>
+<p><strong>OpenAI</strong>（2026-12-08） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 不明・日本: 不明</p>
+<p>オルタナティブ投資会社の Millennium が、複数年の契約で ChatGPT、Codex、OpenAI の専門知識の利用を広げると OpenAI が発表した。OpenAI の applied AI engineers が引き続き Millennium の技術・事業の責任者と協働する。</p>
+<ul>
+<li>関係する人: 金融機関のIT・AI担当、経営層</li>
+<li>今日できること: 金融業での導入事例として、OpenAI のエンジニアが顧客企業の技術・事業の責任者と協働する形になっている点を自社の導入計画の参考にする。</li>
+<li>出典: <a href="https://openai.com/index/millennium-expands-openai-access">https://openai.com/index/millennium-expands-openai-access</a></li>
+</ul>
+<h2 id="5-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in-google-analytics">5. See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</h2>
+<p><strong>Google</strong>（2026-12-08） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: プレビュー・日本: 不明</p>
+<p>Google は、Google Analytics の対話型の機能 Ask Advisor を年末のふりかえりに使う方法を紹介した。Ask Advisor は Gemini の機能で作られたエージェント型の対話体験で、数値の変化の理由を診断し、続けて質問できる。English-language のプロパティ向けにベータで提供されている。</p>
+<ul>
+<li>提供条件: English-language のプロパティ向けにベータで提供。地域の記載はない。</li>
+<li>関係する人: マーケティング担当、Google Analytics を使うサイト運営者</li>
+<li>今日できること: English-language のプロパティを持っている場合は、Ask Advisor に「Show me 2026 revenue by month and which age groups convert best.」のように尋ね、続けて変化の理由を質問する。</li>
+<li>出典: <a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</a></li>
+</ul>
+<p class="notice">このページは公式一次情報の要約です。判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しており、性能の評価ではありません。契約・導入の前に必ず出典をご確認ください。</p></article><nav class="pager" aria-label="前後のダイジェスト"><span><a href="/daily/2026-12-08/">← 2026-12-08</a></span><span><a href="/daily/">一覧</a></span><span></span></nav></div></main><footer class="site"><div class="container"><div><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針・検品基準</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a><a href="/rss.xml">RSS</a></div><p>© 2026 AI一次情報デイリー. 記事はAIが公式一次情報から生成し、AIが検品した上で公開しています。出典は各記事末尾に明記しています。</p></div></footer></body></html>
