@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>npm、2FA回避トークンの直接公開を終了へ | AI一次情報デイリー</title><meta name="description" content="npm が、2FA を回避する granular access tokens による直接公開を February 28, 2027 を目標に終了します。該当トークンは自動で失効するため、CI から公開する開発者に関係します。"><link rel="canonical" href="https://healtharchi.github.io/posts/2026-12-15-npm-bypass-2fa-direct-publishing-end/"><link rel="alternate" type="application/rss+xml" title="AI一次情報デイリー" href="https://healtharchi.github.io/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="google-site-verification" content="_NVhFI_B55-3zLldzhOMXe-0zPVzY5gzc1mwqOu9IYM"><meta name="robots" content="max-image-preview:large"><meta property="og:site_name" content="AI一次情報デイリー"><meta property="og:type" content="article"><meta property="og:title" content="npm、2FA回避トークンの直接公開を終了へ"><meta property="og:description" content="npm が、2FA を回避する granular access tokens による直接公開を February 28, 2027 を目標に終了します。該当トークンは自動で失効するため、CI から公開する開発者に関係します。"><meta property="og:url" content="https://healtharchi.github.io/posts/2026-12-15-npm-bypass-2fa-direct-publishing-end/"><meta property="og:image" content="https://healtharchi.github.io/og-default.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="npm、2FA回避トークンの直接公開を終了へ"><meta name="twitter:description" content="npm が、2FA を回避する granular access tokens による直接公開を February 28, 2027 を目標に終了します。該当トークンは自動で失効するため、CI から公開する開発者に関係します。"><meta name="twitter:image" content="https://healtharchi.github.io/og-default.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"npm、2FA回避トークンの直接公開を終了へ","description":"npm が、2FA を回避する granular access tokens による直接公開を February 28, 2027 を目標に終了します。該当トークンは自動で失効するため、CI から公開する開発者に関係します。","datePublished":"2026-12-14T22:53:56.000Z","dateModified":"2026-12-14T22:53:56.000Z","inLanguage":"ja","mainEntityOfPage":"https://healtharchi.github.io/posts/2026-12-15-npm-bypass-2fa-direct-publishing-end/","author":{"@type":"Organization","name":"AI一次情報デイリー","url":"https://healtharchi.github.io"},"publisher":{"@type":"Organization","name":"AI一次情報デイリー","url":"https://healtharchi.github.io"},"image":["https://healtharchi.github.io/og-default.png"],"citation":["https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"],"keywords":"GitHub,npm,trusted publishing,2FA,セキュリティ"}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-3LNRYGPH78"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3LNRYGPH78');</script><link rel="stylesheet" href="/_astro/Base.iEgBZBU_.css"></head><body><header class="site"><div class="container"><a class="brand" href="/">AI一次情報デイリー<small>一次情報だけ。毎日。判定つき。</small></a><nav aria-label="メイン"><a href="/reference/models/">料金定点表</a><a href="/daily/">日次</a><a href="/posts/">記事</a><a href="/editorial-policy/">編集方針</a><a href="/rss.xml">RSS</a></nav></div></header><main><div class="container"><article><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-14T22:53:56.000Z">公開 2026-12-15</time><span class="badge" title="検品モデル: gpt-6.2-sol / スコア 100">✓ AI検品済み</span></div><h1>npm、2FA回避トークンの直接公開を終了へ</h1><p class="meta">npm が、2FA を回避する granular access tokens による直接公開を February 28, 2027 を目標に終了します。該当トークンは自動で失効するため、CI から公開する開発者に関係します。</p><p class="meta"><span>対象:</span><span class="chip">npm パッケージの公開者・メンテナー</span><span class="chip">CI/CD を運用する開発者</span><span class="chip">企業のセキュリティ担当</span></p><aside class="verdict wait" aria-label="判定"><div class="mark">△</div><div><div class="label">判定: 様子見</div><div class="reason">終了は February 28, 2027 を目標とする告知の段階で、地域ごとの扱いは出典に記載がないため様子見としました。bypass-2FA GATs で直接公開しているワークフローには、出典が trusted publishing への切り替えを案内しています。</div></div></aside><nav class="toc" aria-label="目次"><strong>目次</strong><ol><li><a href="#何が発表されたか">何が発表されたか</a></li><li><a href="#誰に関係するか">誰に関係するか</a></li><li><a href="#今日できること">今日できること</a></li><li><a href="#注意点">注意点</a></li></ol></nav><h2 id="何が発表されたか">何が発表されたか</h2>
+<p>GitHub が 2026-12-14 付の変更履歴で、npm パッケージの公開方法の変更を告知しました。</p>
+<ul>
+<li><strong>終わるもの</strong>: two-factor authentication (2FA) を回避する granular access tokens (GATs) による直接公開</li>
+<li><strong>時期</strong>: February 28, 2027 を目標としています（出典の表現は「targeting」で、目標日という書き方です）</li>
+<li><strong>そのとき起きること</strong>: 変更が有効になると、直接公開の権限を持つ bypass-2FA GATs は、npm がすべて自動で失効させます</li>
+<li><strong>変わらないもの</strong>: 2FA を使った直接公開は、引き続き利用できます</li>
+</ul>
+<h2 id="誰に関係するか">誰に関係するか</h2>
+<ul>
+<li><strong>npm パッケージの公開者・メンテナー</strong>: bypass-2FA GATs で直接公開している場合、変更が有効になるとそのトークンは自動で失効します。</li>
+<li><strong>CI/CD を運用する開発者</strong>: ワークフローがこのトークンを使っている場合、CI からの直接公開を続ける方法として trusted publishing への切り替えが案内されています。</li>
+<li><strong>企業のセキュリティ担当</strong>: 社内の公開の流れが、下の表のどの方法に当たるかを確かめる材料になります。</li>
+</ul>
+<p>出典が挙げている方法を、目的別に整理すると次のとおりです。</p>
+<table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>出典が挙げる方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CI から直接公開を続ける</td>
+<td>trusted publishing へ切り替える</td>
+</tr>
+<tr>
+<td>メンテナーが 2FA で各リリースを承認する</td>
+<td>新しい bypass-2FA GAT を staged publishing に使う</td>
+</tr>
+<tr>
+<td>2FA を使って直接公開する</td>
+<td>引き続き利用できる</td>
+</tr>
+</tbody>
+</table>
+<h2 id="今日できること">今日できること</h2>
+<ul>
+<li>CI のワークフローが、bypass-2FA の granular access token で npm へ直接公開していないかを確認する</li>
+<li>該当していて、CI からの直接公開を続けたい場合は、trusted publishing への切り替えを計画する</li>
+<li>メンテナーが 2FA で各リリースを承認する運用にする場合は、新しい bypass-2FA GAT を staged publishing に使う形を検討する</li>
+<li>GitHub Community の npm migration roadmap で、staged publishing と trusted publishing の改善予定を確認する。移行の障害があれば、そこで共有できます</li>
+</ul>
+<h2 id="注意点">注意点</h2>
+<ul>
+<li>February 28, 2027 は目標として書かれた日付です。記事の内容は出典の公開時点（2026-12-14）のものです。</li>
+<li>trusted publishing と staged publishing の設定手順は、出典に記載なし。</li>
+<li>料金と、地域ごとの扱いは、出典に記載なし。</li>
+</ul>
+<section class="sources"><h2>出典（一次情報）</h2><ol><li><a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" rel="noopener" target="_blank">npm to end direct publishing with bypass-2FA tokens</a><span> — GitHub（2026-12-14）</span></li></ol></section><p class="notice">この記事はAI（調査・執筆: Claude（Anthropic））が上記の公式一次情報だけを根拠に生成し、別のAI（OpenAI Codex）が出典との整合・捏造の有無・構成を検品して公開しています。検品基準は<a href="/editorial-policy/">編集方針</a>で公開しています。誤りを見つけた場合は<a href="/contact/">お問い合わせ</a>からご連絡ください。</p><p class="tags"><a class="chip" href="/tags/GitHub/">GitHub</a><a class="chip" href="/tags/npm/">npm</a><a class="chip" href="/tags/trusted%20publishing/">trusted publishing</a><a class="chip" href="/tags/2FA/">2FA</a><a class="chip" href="/tags/%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3/">セキュリティ</a></p></article><section><h2>関連記事</h2><div class="grid"><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-13T01:11:59.000Z">2026-12-13</time><span class="chip">○ 試す価値あり</span></div><h3><a href="/posts/2026-12-13-github-copilot-gpt-6-3-astra-ga/">Copilot、GPT-6.3 Astraを一般提供</a></h3><p>Copilot で OpenAI の GPT-6.3 Astra が一般提供に。対象は Copilot Pro+・Max・Business・Enterprise で、展開は段階的、課金は利用量ベースです。開発者と管理者に関係します。</p></article><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-10T22:56:03.000Z">2026-12-11</time><span class="chip">○ 試す価値あり</span></div><h3><a href="/posts/2026-12-11-github-issue-artifacts-generally-available/">GitHub、Issue artifactsを一般提供</a></h3><p>GitHubがIssue artifactsを一般提供にしました。エージェントの生成物や文脈をissueに直接添付できます。対象はGitHub.com上のFree・Team・Enterprise Cloudで、開発チームに関係します。</p></article><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-08T22:55:42.000Z">2026-12-09</time><span class="chip">○ 試す価値あり</span></div><h3><a href="/posts/2026-12-09-openai-codex-nemesiis-dotnet-vulnerability-response/">OpenAI、.NETの脆弱性NemesIISの対応を公表</a></h3><p>OpenAIは、Codexで.NETの脆弱性「NemesIIS」の影響範囲を調べた経緯を公表しました。Microsoftはセキュリティ更新を公開しており、Windowsで.NET Frameworkを使う組織に関係します。</p></article><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-06T22:51:59.000Z">2026-12-07</time><span class="chip">△ 様子見</span></div><h3><a href="/posts/2026-12-07-aisi-anthropic-lattice-crypto-research/">AISI、Anthropicの格子暗号研究などを紹介</a></h3><p>AISIが「AI情報通」でAnthropicの格子暗号に関する研究成果などを紹介しました。Anthropicは現在のセキュリティシステムに実用上の影響を及ぼすものではないと説明しています。暗号を扱うIT部門や開発者に関係します。</p></article></div></section></div></main><footer class="site"><div class="container"><div><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針・検品基準</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a><a href="/rss.xml">RSS</a></div><p>© 2026 AI一次情報デイリー. 記事はAIが公式一次情報から生成し、AIが検品した上で公開しています。出典は各記事末尾に明記しています。</p></div></footer></body></html>
