@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2026-12-18 のAI公式アップデート（4件） | AI一次情報デイリー</title><meta name="description" content="2026-12-18 に確認した公式発表 4 件の要約と判定。主な項目: Customize GitHub Copilot in the cloud with dotfiles"><link rel="canonical" href="https://healtharchi.github.io/daily/2026-12-18/"><link rel="alternate" type="application/rss+xml" title="AI一次情報デイリー" href="https://healtharchi.github.io/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="google-site-verification" content="_NVhFI_B55-3zLldzhOMXe-0zPVzY5gzc1mwqOu9IYM"><meta name="robots" content="noindex"><meta name="robots" content="max-image-preview:large"><meta property="og:site_name" content="AI一次情報デイリー"><meta property="og:type" content="website"><meta property="og:title" content="2026-12-18 のAI公式アップデート（4件）"><meta property="og:description" content="2026-12-18 に確認した公式発表 4 件の要約と判定。主な項目: Customize GitHub Copilot in the cloud with dotfiles"><meta property="og:url" content="https://healtharchi.github.io/daily/2026-12-18/"><meta property="og:image" content="https://healtharchi.github.io/og-default.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2026-12-18 のAI公式アップデート（4件）"><meta name="twitter:description" content="2026-12-18 に確認した公式発表 4 件の要約と判定。主な項目: Customize GitHub Copilot in the cloud with dotfiles"><meta name="twitter:image" content="https://healtharchi.github.io/og-default.png"><script async src="https://www.googletagmanager.com/gtag/js?id=G-3LNRYGPH78"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3LNRYGPH78');</script><link rel="stylesheet" href="/_astro/Base.iEgBZBU_.css"></head><body><header class="site"><div class="container"><a class="brand" href="/">AI一次情報デイリー<small>一次情報だけ。毎日。判定つき。</small></a><nav aria-label="メイン"><a href="/reference/models/">料金定点表</a><a href="/daily/">日次</a><a href="/posts/">記事</a><a href="/editorial-policy/">編集方針</a><a href="/rss.xml">RSS</a></nav></div></header><main><div class="container"><article><div class="meta"><span class="chip type">日次ダイジェスト</span><time datetime="2026-12-18T00:34:56.000Z">2026-12-18</time><span class="badge">✓ AI検品済み（各項目を出典と照合）</span></div><h1>2026-12-18 のAI公式アップデート（4件）</h1><p class="meta">2026-12-18 に確認した公式発表 4 件の要約と判定。主な項目: Customize GitHub Copilot in the cloud with dotfiles</p><p>公式発表 4 件。各項目は公式一次情報の要約で、判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しています。</p>
+<h2 id="1-customize-github-copilot-in-the-cloud-with-dotfiles">1. Customize GitHub Copilot in the cloud with dotfiles</h2>
+<p><strong>GitHub</strong>（2026-12-17） ／ 判定: <strong>○ 試す価値あり</strong> ／ 重要度 3/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>GitHub は、個人の skills、custom agents、custom instructions を dotfiles リポジトリに push することで、Copilot in the cloud に持ち込めるようにした。カスタマイズは、github.com や GitHub Mobile などどのクライアントから始めたクラウドセッションにも付いてくる。github.com と GitHub Enterprise Cloud で利用でき、GitHub Enterprise Server 3.25 で対応予定。</p>
+<ul>
+<li>提供条件: github.com と GitHub Enterprise Cloud で「available now」。GitHub Enterprise Server は 3.25 で対応予定（まだ未対応）。地域の記載はない。</li>
+<li>関係する人: GitHub Copilot を使う開発者、Copilot のクラウドセッションを使うチーム</li>
+<li>今日できること: dotfiles 用の個人リポジトリを作るか、既にある物を使う ／ Copilot in the cloud settings で dotfiles リポジトリを選び、Sync your customizations to the cloud を有効にする ／ Customize page で、同期されたカスタマイズを確認する</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/</a></li>
+</ul>
+<h2 id="2-secret-risk-assessments-now-show-enterprise-public-leaks">2. Secret risk assessments now show enterprise public leaks</h2>
+<p><strong>GitHub</strong>（2026-12-17） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>GitHub の secret risk assessment で、GitHub public monitoring が自社の enterprise に帰属すると判定したシークレットの件数を確認できるようになった。GitHub Secret Protection を契約していない enterprise でも見られ、GitHub Enterprise Cloud の顧客向けに一般提供されている。</p>
+<ul>
+<li>提供条件: GitHub Enterprise Cloud の顧客向けに一般提供。public monitoring のデータの閲覧には enterprise レベルの権限が必要。</li>
+<li>料金: secret risk assessment は「free」と記載されている。それ以外の料金の記載はない。</li>
+<li>関係する人: GitHub Enterprise Cloud の管理者、企業のセキュリティ担当</li>
+<li>今日できること: GitHub Enterprise Cloud の enterprise admin は、organization の secret risk assessment を開き、親 enterprise の公開漏えいシークレットの件数を確認する ／ まだ実行していない場合は、無料の secret risk assessment を実行する</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/</a></li>
+</ul>
+<h2 id="3-introducing-embeddinggemma-for-biomedicine">3. Introducing EmbeddingGemma for Biomedicine</h2>
+<p><strong>Google</strong>（2026-12-17） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 一般提供・日本: 不明</p>
+<p>Google は、医療AIの開発者・研究者向けのオープンな軽量マルチモーダル埋め込みモデル EmbeddingGemma for Biomedicine を公開した。医用画像・臨床テキスト・単一細胞の遺伝子発現プロファイルを共通の埋め込み空間に写し、ローカルやオフラインでの検索・分類・クラスタリングに使える。Hugging Face、Gemini platform、Kaggle で HAI-DEF Terms of Use のもと同日から入手できる。</p>
+<ul>
+<li>提供条件: Hugging Face、Gemini platform、Kaggle で HAI-DEF Terms of Use のもと公開日から入手可能。オンデバイス用は Hugging Face の LiteRT Community 経由。地域の記載はない。</li>
+<li>関係する人: 医療AIの開発者、医療・生命科学の研究者、病院や医療機関のIT部門</li>
+<li>今日できること: Hugging Face、Gemini platform、Kaggle のいずれかから HAI-DEF Terms of Use を確認したうえでモデルを入手する ／ HAI-DEF developer site でモデルカード、ドキュメント、クイックスタートとファインチューニングのノートブックを読む ／ 4 つの対話型デモ（CXR Classification、Similar Case Search、Clinical Guideline Search、Digital Pathology）で検索と分類の動きを確かめる ／ スマートフォンでは Google AI Edge Gallery（Android・iOS）の Biosafety Docs RAG デモをオフラインで試す</li>
+<li>出典: <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</a></li>
+</ul>
+<h2 id="4-list-github-code-quality-findings-with-the-github-mcp-server">4. List GitHub Code Quality findings with the GitHub MCP server</h2>
+<p><strong>GitHub</strong>（2026-12-17） ／ 判定: <strong>× 無視でOK</strong> ／ 重要度 2/5 ／ 提供: 不明・日本: 不明</p>
+<p>GitHub MCP server に list_code_quality_findings ツールが加わり、AIエージェントがリポジトリの GitHub Code Quality の指摘を、番号を先に調べなくても一覧して仕分けられるようになった。使うには GitHub MCP server の設定で code_quality toolset を有効にし、リポジトリで GitHub Code Quality が有効で、指摘を見る権限があることが必要。</p>
+<ul>
+<li>提供条件: 出典は「now includes」と書くのみで、一般提供かプレビューかの記載はない。GitHub Code Quality は GitHub Team と GitHub Enterprise Cloud で利用でき、GitHub Enterprise Server では利用できない。</li>
+<li>関係する人: GitHub MCP server を使う開発者、GitHub Code Quality を使うチーム</li>
+<li>今日できること: GitHub MCP server の設定で code_quality toolset を有効にする ／ リポジトリで GitHub Code Quality が有効か、指摘を見る権限があるかを確認する ／ エージェントに「What open code quality findings are there in this repository?」と尋ねて一覧を出させる</li>
+<li>出典: <a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/</a></li>
+</ul>
+<p class="notice">このページは公式一次情報の要約です。判定はルール（提供段階 × 日本での利用可否 × 重要度）で自動付与しており、性能の評価ではありません。契約・導入の前に必ず出典をご確認ください。</p></article><nav class="pager" aria-label="前後のダイジェスト"><span><a href="/daily/2026-12-17/">← 2026-12-17</a></span><span><a href="/daily/">一覧</a></span><span></span></nav></div></main><footer class="site"><div class="container"><div><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針・検品基準</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a><a href="/rss.xml">RSS</a></div><p>© 2026 AI一次情報デイリー. 記事はAIが公式一次情報から生成し、AIが検品した上で公開しています。出典は各記事末尾に明記しています。</p></div></footer></body></html>
