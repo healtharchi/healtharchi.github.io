@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Google、Geminiに暗号解読の悪用を防ぐ制限を導入 | AI一次情報デイリー</title><meta name="description" content="Google DeepMindが、広く使われている暗号方式を破る目的でGeminiが使われるのを防ぐ安全対策の展開を始めました。対象は現時点でCarbonとNeonです。防御や教育の用途は引き続き使えるとしています。"><link rel="canonical" href="https://healtharchi.github.io/posts/2026-12-28-google-gemini-cryptanalysis-safeguards/"><link rel="alternate" type="application/rss+xml" title="AI一次情報デイリー" href="https://healtharchi.github.io/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="google-site-verification" content="_NVhFI_B55-3zLldzhOMXe-0zPVzY5gzc1mwqOu9IYM"><meta name="robots" content="max-image-preview:large"><meta property="og:site_name" content="AI一次情報デイリー"><meta property="og:type" content="article"><meta property="og:title" content="Google、Geminiに暗号解読の悪用を防ぐ制限を導入"><meta property="og:description" content="Google DeepMindが、広く使われている暗号方式を破る目的でGeminiが使われるのを防ぐ安全対策の展開を始めました。対象は現時点でCarbonとNeonです。防御や教育の用途は引き続き使えるとしています。"><meta property="og:url" content="https://healtharchi.github.io/posts/2026-12-28-google-gemini-cryptanalysis-safeguards/"><meta property="og:image" content="https://healtharchi.github.io/og-default.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Google、Geminiに暗号解読の悪用を防ぐ制限を導入"><meta name="twitter:description" content="Google DeepMindが、広く使われている暗号方式を破る目的でGeminiが使われるのを防ぐ安全対策の展開を始めました。対象は現時点でCarbonとNeonです。防御や教育の用途は引き続き使えるとしています。"><meta name="twitter:image" content="https://healtharchi.github.io/og-default.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Google、Geminiに暗号解読の悪用を防ぐ制限を導入","description":"Google DeepMindが、広く使われている暗号方式を破る目的でGeminiが使われるのを防ぐ安全対策の展開を始めました。対象は現時点でCarbonとNeonです。防御や教育の用途は引き続き使えるとしています。","datePublished":"2026-12-27T22:48:41.000Z","dateModified":"2026-12-27T22:48:41.000Z","inLanguage":"ja","mainEntityOfPage":"https://healtharchi.github.io/posts/2026-12-28-google-gemini-cryptanalysis-safeguards/","author":{"@type":"Organization","name":"AI一次情報デイリー","url":"https://healtharchi.github.io"},"publisher":{"@type":"Organization","name":"AI一次情報デイリー","url":"https://healtharchi.github.io"},"image":["https://healtharchi.github.io/og-default.png"],"citation":["https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"],"keywords":"Google DeepMind,Gemini,暗号,セキュリティ,利用規約"}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-3LNRYGPH78"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3LNRYGPH78');</script><link rel="stylesheet" href="/_astro/Base.iEgBZBU_.css"></head><body><header class="site"><div class="container"><a class="brand" href="/">AI一次情報デイリー<small>一次情報だけ。毎日。判定つき。</small></a><nav aria-label="メイン"><a href="/reference/models/">料金定点表</a><a href="/daily/">日次</a><a href="/posts/">記事</a><a href="/editorial-policy/">編集方針</a><a href="/rss.xml">RSS</a></nav></div></header><main><div class="container"><article><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-27T22:48:41.000Z">公開 2026-12-28</time><span class="badge" title="検品モデル: gpt-6.2-sol / スコア 100">✓ AI検品済み</span></div><h1>Google、Geminiに暗号解読の悪用を防ぐ制限を導入</h1><p class="meta">Google DeepMindが、広く使われている暗号方式を破る目的でGeminiが使われるのを防ぐ安全対策の展開を始めました。対象は現時点でCarbonとNeonです。防御や教育の用途は引き続き使えるとしています。</p><p class="meta"><span>対象:</span><span class="chip">Geminiを使う開発者</span><span class="chip">企業のセキュリティ担当</span><span class="chip">暗号・数学の研究者や学習者</span></p><aside class="verdict wait" aria-label="判定"><div class="mark">△</div><div><div class="label">判定: 様子見</div><div class="reason">安全対策は、最新のGeminiモデル（現時点ではCarbonとNeon）で展開が始まった段階です。規約の更新は予定として示され、日本での扱いは出典に記載がないため、様子見とします。</div></div></aside><nav class="toc" aria-label="目次"><strong>目次</strong><ol><li><a href="#何が発表されたか">何が発表されたか</a></li><li><a href="#誰に関係するか">誰に関係するか</a></li><li><a href="#今日できること">今日できること</a></li><li><a href="#注意点">注意点</a></li></ol></nav><h2 id="何が発表されたか">何が発表されたか</h2>
+<p>Google DeepMindは2026年12月27日、Geminiを暗号の攻撃に使わせないための安全対策を発表しました。モデル側の対策と規約の更新では、進み具合が異なります。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>内容</th>
+<th>段階</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>モデル側の安全対策</td>
+<td>広く使われている暗号方式を破る使い方などを防ぐ</td>
+<td>最新のGeminiモデル（現時点ではCarbonとNeon）で展開を開始</td>
+</tr>
+<tr>
+<td>規約（Generative AI Prohibited Use Policy）</td>
+<td>広く使われている暗号の安全性を下げる目的での利用が禁止だと、より明示する</td>
+<td>更新する予定。時期は出典に記載なし</td>
+</tr>
+</tbody>
+</table>
+<p>同じ発表では、NSA（National Security Agency）などによる12月2日の勧告にも触れています。勧告は、耐量子計算機暗号（post-quantum encryption）への移行を早めるよう促したものです。Google DeepMindは、ほかのAIラボやインターネット企業とともに、この移行を支える取り組みを約束したとしています。</p>
+<h2 id="誰に関係するか">誰に関係するか</h2>
+<p>出典の説明を、用途別に整理すると次のとおりです。</p>
+<table>
+<thead>
+<tr>
+<th>読者</th>
+<th>引き続き使えるとされる用途</th>
+<th>防ぐ対象とされる用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geminiを使う開発者</td>
+<td>耐量子計算機暗号へのコード移植、暗号ライブラリを使ったソフトウェアの保護</td>
+<td>広く使われている暗号方式を破ること</td>
+</tr>
+<tr>
+<td>企業のセキュリティ担当</td>
+<td>セキュリティレビュー、防御目的の運用</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>暗号・数学の研究者や学習者</td>
+<td>教育・教科書レベルの学習、数学の証明の生成と確認</td>
+<td>暗号の土台となる困難性の仮定を弱めることなど</td>
+</tr>
+</tbody>
+</table>
+<h2 id="今日できること">今日できること</h2>
+<ul>
+<li><strong>モデルを確かめる</strong>: 使っているGeminiのモデルが、CarbonまたはNeonかを確認します。</li>
+<li><strong>用途を分ける</strong>: 暗号に関わる作業を書き出し、防御・教育の用途か、暗号方式を破る用途かに分けます。</li>
+<li><strong>移行に使えるか検討する</strong>: 耐量子計算機暗号へのコード移植にGeminiを使えるか、自社のコードで検討します。</li>
+</ul>
+<h2 id="注意点">注意点</h2>
+<ul>
+<li>Google DeepMindは、影響を受けるのは限られた数の、非常に特定的なリクエストだと見込んでいます。</li>
+<li>一方で、暗号解析のように防御にも攻撃にも使える操作では、不要な拒否が起きることがあると認めています。誤った拒否を減らす改良は続けているとしています。</li>
+<li>拒否されたときの申請先、対象プラン、日本での扱いは、出典に記載なしです。</li>
+<li>モデル名と展開の状況は、2026年12月27日の発表に記載の時点のものです。</li>
+</ul>
+<section class="sources"><h2>出典（一次情報）</h2><ol><li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" rel="noopener" target="_blank">Dedicated cryptanalysis safeguards for Gemini</a><span> — Google DeepMind（2026-12-27）</span></li></ol></section><p class="notice">この記事はAI（調査・執筆: Claude（Anthropic））が上記の公式一次情報だけを根拠に生成し、別のAI（OpenAI Codex）が出典との整合・捏造の有無・構成を検品して公開しています。検品基準は<a href="/editorial-policy/">編集方針</a>で公開しています。誤りを見つけた場合は<a href="/contact/">お問い合わせ</a>からご連絡ください。</p><p class="tags"><a class="chip" href="/tags/Google%20DeepMind/">Google DeepMind</a><a class="chip" href="/tags/Gemini/">Gemini</a><a class="chip" href="/tags/%E6%9A%97%E5%8F%B7/">暗号</a><a class="chip" href="/tags/%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3/">セキュリティ</a><a class="chip" href="/tags/%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84/">利用規約</a></p></article><section><h2>関連記事</h2><div class="grid"><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-24T22:52:08.000Z">2026-12-25</time><span class="chip">△ 様子見</span></div><h3><a href="/posts/2026-12-25-aws-agentcore-third-party-guardrails/">AWS AgentCore、他社ガードレールに対応</a></h3><p>AWSがAmazon Bedrock AgentCoreのpolicyで、他社のガードレールを使う仕組みと手順を公式ブログで解説。対応する提供元、料金の考え方、適用前の試し方を、エージェントを運用する開発者とセキュリティ担当向けに整理。</p></article><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-16T22:52:33.000Z">2026-12-17</time><span class="chip">△ 様子見</span></div><h3><a href="/posts/2026-12-17-google-gemini-titanium-cyber-defense/">Google、サイバー防御のGemini Titanium発表</a></h3><p>Googleがサイバー防御向けモデルGemini Titaniumを発表。使えるのは新設のFairwind Beacon階層で承認された重要インフラ事業者や政府などに限られ、日本からの利用可否は出典に記載がありません。</p></article><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-15T22:52:31.000Z">2026-12-16</time><span class="chip">○ 試す価値あり</span></div><h3><a href="/posts/2026-12-16-github-copilot-models-deprecated-december/">GitHub Copilot、大半の機能でFable 5など廃止</a></h3><p>GitHub が 2026-12-14 付で、Claude Fable 5 や Grok 4.6 などを GitHub Copilot のほとんどの機能で廃止しました。該当モデルをワークフローや連携で使う開発者と管理者に関係します。</p></article><article class="card"><div class="meta"><span class="chip type">速報解説</span><time datetime="2026-12-14T22:53:56.000Z">2026-12-15</time><span class="chip">△ 様子見</span></div><h3><a href="/posts/2026-12-15-npm-bypass-2fa-direct-publishing-end/">npm、2FA回避トークンの直接公開を終了へ</a></h3><p>npm が、2FA を回避する granular access tokens による直接公開を February 28, 2027 を目標に終了します。該当トークンは自動で失効するため、CI から公開する開発者に関係します。</p></article></div></section></div></main><footer class="site"><div class="container"><div><a href="/about/">運営者情報</a><a href="/editorial-policy/">編集方針・検品基準</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a><a href="/rss.xml">RSS</a></div><p>© 2026 AI一次情報デイリー. 記事はAIが公式一次情報から生成し、AIが検品した上で公開しています。出典は各記事末尾に明記しています。</p></div></footer></body></html>
